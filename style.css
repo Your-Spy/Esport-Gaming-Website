@@ -1,0 +1,573 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Smooch+Sans:wght@100..900&display=swap');
+/* font-family: "Science Gothic", sans-serif; */
+/* font-family: "Smooch Sans", sans-serif; */
+/* font-family: "Poppins", sans-serif; */
+/* font-family: "Roboto", sans-serif; */
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    transition: all 0.2s cubic-bezier(0.73, 0.1, 0.42, 0.96);
+    scroll-behavior: smooth;
+}
+
+.navCont{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #111823;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 2px 2px 20px rgba(255, 68, 0, 0.525);
+}
+.navCont img{
+    width: 100px;
+}
+.NavContainer{
+    list-style-type: none;
+    color: white;
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: "Smooch Sans", sans-serif;
+}
+.NavItems{
+    cursor: pointer;
+    padding: 10px 30px;
+    border-radius: 7px;
+    transform: skew(-4deg);
+    border: 1px solid rgba(218, 74, 12, 0.463);
+    
+    
+}
+.NavItems:hover{
+    transform: skew(-4deg) translateY(-6px);
+    border: 1px solid rgba(218, 74, 12, 0.463);
+    background-image: linear-gradient(90deg,rgb(218, 74, 12) 0%, rgb(186, 91, 8) 100%);
+    
+}
+.LandContainer{
+    padding-left: 100px;
+    padding-bottom: 120px;
+    background-color:#171e28 ;
+
+}
+.Landtitle{
+    font-size: 4rem;
+    font-family: "Science Gothic", sans-serif;
+    color: white;
+    justify-content: space-between;
+}
+.Landdesc{
+    font-size: 1.5rem;
+    font-family: "Poppins";
+    color: rgba(255, 255, 255, 0.576);
+}
+.LandImg img{
+    width: 400px;
+}
+.LandImg {
+    margin: 50px;
+    padding: 20px;
+    background: linear-gradient(90deg, rgb(218, 74, 12) 0%, rgb(186, 91, 8) 100%);
+    border-top-left-radius: 50%;
+    border-top-right-radius: 25%;
+    border-bottom-left-radius: 25%;
+    border-bottom-right-radius: 50%;
+    
+    animation: cloudMorph 6s ease-in-out infinite alternate;
+}
+.LandFirst{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.aTag{
+    text-decoration: none;
+    color: white;
+}
+
+
+@keyframes cloudMorph {
+    0% {
+        border-top-left-radius: 50%;
+        border-top-right-radius: 55%;
+        border-bottom-left-radius: 45%;
+        border-bottom-right-radius: 50%;
+        transform: translateY(0px);
+    }
+    25%{
+        border-top-left-radius: 40%;
+        border-top-right-radius: 65%;
+        border-bottom-left-radius: 50%;
+        border-bottom-right-radius: 45%;
+        transform: translateY(-10px);
+    }
+    50% {
+        border-top-left-radius: 60%;
+        border-top-right-radius: 35%;
+        border-bottom-left-radius: 40%;
+        border-bottom-right-radius: 65%;
+        transform: translateY(-5px);
+    }
+    75%{
+        border-top-left-radius: 55%;
+        border-top-right-radius: 40%;
+        border-bottom-left-radius: 45%;
+        border-bottom-right-radius: 75%;
+        transform: translateY(-10px);
+    }
+    100% {
+        border-top-left-radius: 45%;
+        border-top-right-radius: 40%;
+        border-bottom-left-radius: 55%;
+        border-bottom-right-radius: 55%;
+        transform: translateY(0px);
+    }
+}
+
+.LandBtns{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+}
+.Btns{
+    cursor: pointer;
+    color: white;
+    font-size: 2rem;
+    padding: 10px 50px;
+    font-family: "Poppins", sans-serif;
+    border-radius: 15px;
+    border: 2px solid orangered;
+    
+}
+.Btns:hover{
+    cursor: pointer;
+    color: white;
+    font-size: 2rem;
+    padding: 10px 50px;
+    font-family: "Poppins", sans-serif;
+    border: 2px solid orangered;
+    background: rgba(233, 66, 5, 0.942);
+    
+}
+.TeamContainer{
+    padding-top: 30px;
+    padding-left: 100px;
+    background-color:#0d1117 ;
+    padding-bottom: 60px;
+
+}
+.TeamContainer h2{
+    color:rgb(218, 74, 12);
+    font-size: 3rem;
+    font-family: "Science Gothic", sans-serif;
+
+}
+.playerCards{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 50px;
+}
+.Card{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+    background-color: #171e28;
+    padding: 10px 30px;
+    border-radius: 10px;
+    box-shadow: 1px 11px 4px #0000003b;
+    border: 1px solid #171e28;
+}
+.Card:hover{
+    box-shadow: 2px 11px 4px #00000085;
+    transform: translateY(-4px);
+    border: 1px solid rgba(255, 255, 255, 0.326);
+}
+.Card img{
+    width: 100px;
+    border-radius: 50%;
+}
+.CardInfo h2{
+    color: white;
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+}
+.CardInfo p{
+    color: rgba(176, 249, 6, 0.883);
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 1rem;
+}
+.AchContainer{
+    padding-top: 30px;
+    padding-left: 100px;
+    background-color:#171e28 ;
+    padding-bottom: 60px;
+}
+.AchContainer h2{
+    color:rgb(218, 74, 12);
+    font-size: 3rem;
+    font-family: "Science Gothic", sans-serif;
+}
+
+.achievementCards {
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.achievementCard {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #0d1117; 
+    border-radius: 10px;
+    padding: 30px 40px;
+    width: 45%; 
+    box-shadow: 1px 11px 4px #0000003b;
+    border: 1px solid rgba(218, 74, 12, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.achievementCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgb(218, 74, 12);
+}
+
+.trophyIcon {
+    font-size: 2rem;
+    color: rgb(218, 74, 12); 
+    line-height: 1;
+}
+
+.trophyIcon.gold {
+    color: #ffd700;
+}
+.trophyIcon.silver {
+    color: #c0c0c0;
+}
+.trophyIcon.bronze {
+    color: #cd7f32;
+}
+
+
+.achievementInfo {
+    flex-grow: 1;
+}
+
+.achievementInfo h3 {
+    color: white;
+    font-family: "Science Gothic", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.achievementInfo p {
+    color: rgba(255, 255, 255, 0.7);
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.year-badge {
+    position: absolute;
+    top: 55px;
+    right: -8px;
+    background-image: linear-gradient(135deg, rgb(218, 74, 12) 0%, rgb(186, 91, 8) 100%);
+    color: white;
+    padding: 5px 25px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    transform: translate(25px, 20px) rotate(45deg);
+    transform-origin: 100% 0%;
+    width: 150px;
+    text-align: center;
+    box-shadow: -1px 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+.GalleryCont {
+    padding-top: 30px;
+    padding-left: 100px;
+    background-color: #0d1117;
+    padding-bottom: 60px;
+}
+
+.GalleryCont h2 {
+    color: rgb(218, 74, 12);
+    font-size: 3rem;
+    font-family: "Science Gothic", sans-serif;
+    margin-bottom: 30px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: minmax(200px, auto); 
+    gap: 15px;
+    padding-right: 100px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+    border: 3px solid transparent;
+}
+
+.gallery-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+    border: 3px solid rgb(218, 74, 12);
+
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery-item.tall {
+    grid-row: span 2; 
+}
+.gallery-item.wide {
+    grid-column: span 2; 
+}
+.StoreCont{
+    padding-top: 30px;
+    padding-left: 100px;
+    background-color:#171e28 ;
+    padding-bottom: 60px;
+}
+.StoreCont h2{
+    color:rgb(218, 74, 12);
+    font-size: 3rem;
+    font-family: "Science Gothic", sans-serif;
+}
+
+.ItemCards{
+    margin-top: 50px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+}
+.merchCard{
+    padding: 20px;
+    background-color: #0d1117;
+    width: 250px;
+    border-radius: 7px;
+    border: 0.5px solid rgba(218, 74, 12, 0.253);
+    box-shadow: 0px 5px 10px -5px black;
+    overflow: hidden;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.merchCard:hover{
+
+    box-shadow: 0px 5px 10px -2px black;
+    transform: scale(1.02);
+    border: 0.5px solid rgba(218, 74, 12, 0.749);
+}
+.merchInfo{
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+.merchInfo h1{
+    font-family: "Smooch Sans", sans-serif;
+    color: white;
+    font-size: 3rem;
+}
+.merchInfo p{
+    font-family: "Smooch Sans", sans-serif;
+    color: rgba(255, 255, 255, 0.51);
+    font-size: 1rem; 
+}
+.merchBtn{
+    margin-top: 20px;
+    border: none;
+    color: white;
+    font-size: 1.25rem;
+    padding: 10px;
+    border-radius: 7px;
+    background-color: rgb(53, 143, 15);
+
+}
+.merchBtn:hover{
+    background-color: rgb(11, 193, 41);
+}
+.merchBtn:hover{
+    box-shadow: 0px 5px 10px -4px rgb(0, 0, 0);
+}
+.aboutCont{
+    padding-top: 30px;
+    padding-left: 100px;
+    background-color:#0d1117 ;
+    padding-bottom: 60px;
+}
+.aboutCont h2{
+    color:rgb(218, 74, 12);
+    font-size: 3rem;
+    font-family: "Science Gothic", sans-serif;
+}
+.aboutinfo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+.aboutinfo img{
+    width: 360px;
+}
+.aboutinfo p{
+    color: rgba(255, 255, 255, 0.7);
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.ContactCont{
+    padding-top: 30px;
+    padding-left: 100px;
+    padding-right: 100px;
+    background-color:#111823 ; 
+    padding-bottom: 60px;
+}
+.ContactCont h2{
+    color:rgb(218, 74, 12);
+    font-size: 3rem;
+    font-family: "Science Gothic", sans-serif;
+    margin-bottom: 40px;
+}
+.contact-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: flex-start;
+}
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    padding: 15px;
+    border-radius: 7px;
+    border: 1px solid rgba(218, 74, 12, 0.463);
+    background-color: #171e28; 
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    outline: none;
+}
+.contact-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+.contact-form input[type="text"]:focus,
+.contact-form input[type="email"]:focus,
+.contact-form textarea:focus {
+    border-color: rgb(218, 74, 12);
+    box-shadow: 0 0 5px rgb(218, 74, 12);
+}
+.contact-form button {
+    cursor: pointer;
+    color: white;
+    font-size: 1.5rem;
+    padding: 10px 30px;
+    font-family: "Poppins", sans-serif;
+    border-radius: 10px;
+    border: 2px solid orangered;
+    background-color: transparent;
+    transition: all 0.3s ease;
+    align-self: flex-start;
+}
+.contact-form button:hover {
+    background: rgba(233, 66, 5, 0.942);
+    transform: translateY(-2px);
+}
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-family: "Poppins", sans-serif;
+    color: rgba(255, 255, 255, 0.7);
+}
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.info-item i {
+    font-size: 2rem;
+    color: rgb(218, 74, 12);
+}
+.info-text strong {
+    color: white;
+    font-size: 1.25rem;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+.info-text span {
+    font-size: 1rem;
+}
+
+.contact-map {
+    height: 300px;
+    background-color: #0d1117;
+    border-radius: 7px;
+    border: 1px solid rgba(218, 74, 12, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.3);
+    font-family: "Poppins", sans-serif;
+}
+
+
+#StoreCont,
+#aboutCont,
+#ContactCont{
+    scroll-margin-top: 80px; 
+}
+.footerCont{
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color:#0d1117 ; 
+    padding-bottom: 60px;
+    color: white;
+    font-family: "Science Gothic", sans-serif;
+}
+.smallA{
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
